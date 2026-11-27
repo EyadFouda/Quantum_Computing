@@ -1,0 +1,167 @@
+{
+  "full_run": true,
+  "duration_seconds": 17.72313708500002,
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "qiskit": "2.6.2",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8",
+    "threadpoolctl": "3.6.0"
+  },
+  "sanity_checks": {
+    "passed": true,
+    "final_links_kernel_max_difference": 0.0,
+    "product_kernel_max_error": 6.661338147750939e-16,
+    "smallest_checked_eigenvalue": 0.07438563414485169
+  },
+  "paired_accuracy_delta_q_minus_classical_mean": 0.0026984126984127,
+  "paired_accuracy_delta_q_minus_classical_sd": 0.015939894382216338,
+  "q_wins": 2,
+  "q_ties": 7,
+  "q_losses": 1,
+  "linked_minus_unlinked_matched_mean_accuracy": 0.008412698412698417,
+  "retained_variance_min": 0.730476586315663,
+  "retained_variance_max": 0.7461604686793514,
+  "confusion_matrices": {
+    "classical_full13": [
+      [
+        116,
+        2,
+        0
+      ],
+      [
+        0,
+        140,
+        2
+      ],
+      [
+        0,
+        3,
+        93
+      ]
+    ],
+    "classical_rbf": [
+      [
+        115,
+        3,
+        0
+      ],
+      [
+        6,
+        132,
+        4
+      ],
+      [
+        0,
+        1,
+        95
+      ]
+    ],
+    "majority": [
+      [
+        0,
+        118,
+        0
+      ],
+      [
+        0,
+        142,
+        0
+      ],
+      [
+        0,
+        96,
+        0
+      ]
+    ],
+    "q_linked": [
+      [
+        115,
+        3,
+        0
+      ],
+      [
+        7,
+        133,
+        2
+      ],
+      [
+        0,
+        1,
+        95
+      ]
+    ],
+    "q_phase": [
+      [
+        115,
+        3,
+        0
+      ],
+      [
+        6,
+        134,
+        2
+      ],
+      [
+        0,
+        1,
+        95
+      ]
+    ],
+    "q_simple": [
+      [
+        115,
+        3,
+        0
+      ],
+      [
+        7,
+        131,
+        4
+      ],
+      [
+        0,
+        1,
+        95
+      ]
+    ],
+    "q_unlinked": [
+      [
+        115,
+        3,
+        0
+      ],
+      [
+        8,
+        131,
+        3
+      ],
+      [
+        0,
+        1,
+        95
+      ]
+    ],
+    "q_unlinked_matched": [
+      [
+        112,
+        4,
+        2
+      ],
+      [
+        7,
+        133,
+        2
+      ],
+      [
+        0,
+        1,
+        95
+      ]
+    ]
+  },
+  "dataset_sha256": "86d6406802806ec55d1a4b067d8c749d05a92a0f15ae11a6537cf877b4681e72",
+  "code_sha256": "999d653171ba0b0391a46db43479d777ef360979bbd1d947f61cdc7bb2696a77"
+}
